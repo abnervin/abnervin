@@ -1,142 +1,107 @@
-<div align="center">
+<h1 align="center">Abner Vinicius</h1>
 
-# Abner Vinicius
+<p align="center">
+Computer Science Student • Electrical Technician • Backend Developer in Training
+</p>
 
-### Computer Science Student • Electrical Technician • Backend Developer
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&width=600&lines=Learning+Java;Learning+Python;Building+Backend+Projects;Future+Software+Engineer"/>
-
-</div>
+<p align="center">
+Java • Python • MySQL • Git • Linux
+</p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 💻 Computer Science Student
+- 🎓 Computer Science Student
 - ⚡ Electrical Technician
-- ☕ Studying Java
-- 🐍 Studying Python
-- 🗄️ Learning MySQL
-- 🚀 Focused on Backend Development
-- 📚 Constantly learning new technologies
+- ☕ Studying Java Backend Development
+- 🐍 Learning Python Automation
+- 🗄️ Learning Database Design with MySQL
+- 🚀 Focused on building real-world projects
+- 🌱 Constantly improving through daily practice
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,mysql,git,github,vscode,linux"/>
-
-</div>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,python,mysql,git,github,vscode,linux" />
+</p>
 
 ---
 
-# 📊 GitHub Dashboard
+## 📊 GitHub Dashboard
 
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=abnervin&show_icons=true&theme=github_dark"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abnervin&layout=compact&theme=github_dark"/>
-
-</div>
+<p align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=abnervin&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abnervin&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-# 🔥 Contribution Streak
+## 🔥 Contribution Streak
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abnervin&theme=github-dark-blue"/>
-
-</div>
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=abnervin&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-# 📈 Activity Graph
+## 📈 Activity Graph
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abnervin&theme=github-dark"/>
-
-</div>
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abnervin&theme=tokyo-night"/>
+</p>
 
 ---
 
-# 📚 Current Learning Roadmap
+## 🎯 Developer Dashboard
 
-| Technology | Status |
-|------------|---------|
-| Java | 🟢 Learning |
-| Python | 🟢 Learning |
-| MySQL | 🟢 Learning |
-| Git & GitHub | 🟢 Learning |
-| Spring Boot | 🟡 Planned |
-| REST APIs | 🟡 Planned |
-| Docker | 🔵 Future |
-| Cloud Computing | 🔵 Future |
+```text
+LEVEL: Backend Developer
 
----
+Java          ███████░░░ 70%
+Python        ██████░░░░ 60%
+MySQL         ██████░░░░ 60%
+Git/GitHub    ███████░░░ 75%
+Spring Boot   ██░░░░░░░░ 20%
 
-# 🚀 Current Projects
-
-### ☕ Java Learning
-Repository dedicated to my Java learning journey.
-
-### 🐍 Python Learning
-Repository dedicated to my Python learning journey.
+Current Quest:
+→ Authentication System
+```
 
 ---
 
-# 🎯 Planned Projects
+## 🚀 Project Roadmap
 
-### 🔐 Authentication System
-Login, registration and user management.
+### Current Projects
 
-### 🏦 Banking System
-Account management and financial operations.
+- 🔐 Authentication System
+- ☕ Java Learning
+- 🐍 Python Learning
 
-### 📦 Inventory Management System
-Product and stock control.
+### Planned Projects
 
-### ⚡ Electrical Service Management System
-Service orders and maintenance management.
+- 🏦 Banking System
+- 📦 Inventory Management System
+- 🌐 REST API with Spring Boot
 
-### 🌐 REST API with Spring Boot
-Backend API following modern development practices.
+### Future Products
 
-### 🤖 Aurora AI
-Long-term artificial intelligence project focused on learning and experimentation.
-
----
-
-# 🎵 Other Activities
-
-- 🎸 Bass Player
-- 🎼 Orchestra Conductor
-- ⛪ Christian Music Ministry
+- 🤖 Aurora AI
+- 🛣️ Routs
+- 🏭 InspeMCA
+- 🚗 OnStreet
 
 ---
 
-# 🌎 Connect With Me
+## 🌍 Career Goal
 
-<div align="center">
-
-<a href="https://github.com/abnervin">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/abner-vin%C3%ADcius-santos-silva-063476352">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-</div>
+Become a Backend Software Engineer, build scalable solutions, contribute to impactful products and work on international technology projects.
 
 ---
 
-<div align="center">
+## 🤝 Connect With Me
 
-### Thanks for visiting my profile!
-
-</div>
+- GitHub: https://github.com/abnervin
+- LinkedIn: www.linkedin.com/in/abner-vinícius-santos-silva-0634176352
