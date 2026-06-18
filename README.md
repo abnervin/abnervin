@@ -1,107 +1,49 @@
-<h1 align="center">Abner Vinicius</h1>
+# Abner Vinicius
 
-<p align="center">
-Computer Science Student • Electrical Technician • Backend Developer in Training
-</p>
+Computer Science Student • Electrical Technician
 
-<p align="center">
-Java • Python • MySQL • Git • Linux
-</p>
+Backend Development with Java | Python | MySQL
 
----
+## 🚀 Currently Learning
 
-## 👨‍💻 About Me
-
-- 🎓 Computer Science Student
-- ⚡ Electrical Technician
-- ☕ Studying Java Backend Development
-- 🐍 Learning Python Automation
-- 🗄️ Learning Database Design with MySQL
-- 🚀 Focused on building real-world projects
-- 🌱 Constantly improving through daily practice
-
----
+- Java
+- Python
+- MySQL
+- Git & GitHub
+- Spring Boot
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,mysql,git,github,vscode,linux" />
-</p>
+Java • Python • MySQL • Git • Linux
 
----
-
-## 📊 GitHub Dashboard
+## 📊 GitHub Stats
 
 <p align="center">
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=abnervin&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abnervin&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=abnervin&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abnervin&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
----
-
-## 🔥 Contribution Streak
+## 📈 Activity
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=abnervin&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abnervin&theme=tokyo-night"/>
 </p>
 
----
+## 🚀 Projects
 
-## 📈 Activity Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abnervin&theme=tokyo-night"/>
-</p>
-
----
-
-## 🎯 Developer Dashboard
-
-```text
-LEVEL: Backend Developer
-
-Java          ███████░░░ 70%
-Python        ██████░░░░ 60%
-MySQL         ██████░░░░ 60%
-Git/GitHub    ███████░░░ 75%
-Spring Boot   ██░░░░░░░░ 20%
-
-Current Quest:
-→ Authentication System
-```
-
----
-
-## 🚀 Project Roadmap
-
-### Current Projects
+### Current
 
 - 🔐 Authentication System
 - ☕ Java Learning
 - 🐍 Python Learning
 
-### Planned Projects
-
-- 🏦 Banking System
-- 📦 Inventory Management System
-- 🌐 REST API with Spring Boot
-
-### Future Products
+### Future
 
 - 🤖 Aurora AI
 - 🛣️ Routs
 - 🏭 InspeMCA
 - 🚗 OnStreet
 
----
+## 🌍 Goal
 
-## 🌍 Career Goal
-
-Become a Backend Software Engineer, build scalable solutions, contribute to impactful products and work on international technology projects.
-
----
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/abnervin
-- LinkedIn: www.linkedin.com/in/abner-vinícius-santos-silva-0634176352
+Become a Backend Software Engineer and build impactful software solutions.
